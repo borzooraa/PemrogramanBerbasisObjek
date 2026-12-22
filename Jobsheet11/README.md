@@ -1,3 +1,4 @@
+
 # Praktikum Pertemuan 11: SOLID Principle dan Collections (Bank Mini)
 
 Proyek Bank Mini ini dibuat secara bertahap mulai dari baseline berbasis array (Langkah 1–3), kemudian direfaktor menggunakan Java Collections Framework (LinkedHashMap), pencatatan riwayat transaksi (SRP), pemisahan penyimpanan berbasis interface (DIP), verifikasi OCP, LSP, ISP, hingga penambahan BusinessAccount sebagai tugas mandiri.
