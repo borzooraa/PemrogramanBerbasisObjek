@@ -1,3 +1,9 @@
+|  | Pemrograman Berbasis Objek |
+| ----- | ----- |
+| NIM | 254107020229 |
+| Nama | Nurfakiyah Rahmadhani |
+| Kelas | TI - 2G |
+| Repository | https://github.com/borzooraa/PemrogramanBerbasisObjek |
 
 # Praktikum Pertemuan 11: SOLID Principle dan Collections (Bank Mini)
 
